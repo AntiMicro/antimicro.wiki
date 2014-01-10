@@ -1,0 +1,58 @@
+One problem that people have had with AntiMicro in the past is when a game has bad controller support. In some cases, the game will allow you to disable controller support in the game so you can use AntiMicro as a form of controller support. In other cases, there are games that will force controller support to be enabled if the game detects any joystick devices on your system. When a game forces controller support to be enabled, it can be a hassle, if not impossible, to use AntiMicro to fix controller support in a game. However, there are a few ways to get around the problem of games having bad controller support depending on the situation. I will talk about a few methods that I have found on Linux to temporarily disable controller support in a game. Different methods work better under certain situations.
+
+## Wine Games
+
+One game that I run under Wine that has caused many problems regarding bad controller support is [DmC Devil May Cry](http://www.devilmaycry.com/). The controls within the game work fine although manual mapping is required. However, the menus are unusable. When you try to navigate a menu, the cursor goes all over the place even when you don't touch the controller so you cannot land on the proper menu item.
+
+This problem is annoying enough to make me not want to use the built-in controller support. However, the game has no way for you to disable controller support. It forces controller support to be enabled if it finds any controllers connected under Wine.
+
+Luckily, there is an option in Wine to disable controller probing. Under PlayOnLinux, you must open a command prompt for the virtual drive that is associated with your game. In PlayOnLinux, you would go to Configure -> Drive -> Wine and click the Command prompt button; in a terminal, you would typically run the program wineconsole. A new command prompt will then launch through Wine. From there, you run the program control. A new window will appear and you will click the Game Controllers option. From here, you can tell Wine to not probe the selected joystick devices.
+
+![Game Controllers Window](http://www.ryochan7.com/static/media/uploads/blog/2014/01/playonlinux_game_controllers.png)
+
+## SDLHack
+
+One program that I had heard about before but never used is a program called [SDLHack](http://www.jspenguin.org/software/sdlhack/). It is a program for SDL 1.2 applications that will allow you to minimize a fullscreen application without having to create an extra X session. It acts as a library wrapper that modifies the behavior of SDL 1.2 and the library wrapper is loaded using LD_PRELOAD. SDLHack also provides a means to disable joystick support in SDL 1.2. You would run the sdlhack script with the -d flag to disable joystick support in SDL 1.2. The URL for the program is http://www.jspenguin.org/software/sdlhack/.
+
+    sdlhack -d supertux2
+
+## Disable Read Access
+
+This is the more invasive way of disabling joystick support for applications that read from joystick devices directly. This will require that you create a new user on your system that will not have access to any joystick devices; I will not delve into how to create users here. The new user that you create will be the user which will run any games in which you would like to force joystick support to be disabled. You will still need to be able to read the joystick devices for the user that will be running AntiMicro.
+
+You will need to find the joystick devices that you would like to disable in the /dev/input, and possibly /dev, directory. One way to find the proper device files is to check the contents of the /proc/bus/input/devices file to see the devices connected to your system. You will then have to find the ones that are joysticks and take note of the Handlers line. This will give you the last part of the file that you will have to change the permissions for. Here is an example of the output for my Xbox 360 controller.
+
+    $ less /proc/bus/input/devices
+    
+    I: Bus=0003 Vendor=045e Product=028e Version=0114
+    N: Name="Microsoft X-Box 360 pad"
+    P: Phys=usb-0000:00:12.0-1/input0
+    S: Sysfs=/devices/pci0000:00/0000:00:12.0/usb3/3-1/3-1:1.0/input/input23
+    U: Uniq=
+    H: Handlers=event11 js1 
+    B: PROP=0
+    B: EV=20000b
+    B: KEY=7cdb000000000000 0 0 0 0
+    B: ABS=3003f
+    B: FF=107030000 0
+
+You can then run chmod or chgrp on the joystick devices to disable those devices from being readable by the new user. Take note that this change will no longer be in affect when you reboot your system. A udev rule could help make the change permanent if you would like that. Here is an example that will make joystick devices belong to the games group.
+
+    $ cat /etc/udev/rules.d/99-custom.rules
+    
+    # Set joystick devices to be owned by games group 
+    KERNEL=="js*", SUBSYSTEM=="input", MODE="660", GROUP="games" 
+     
+    # Set force-feedback devices to be owned by games group 
+    KERNEL=="event*", SUBSYSTEM=="input", MODE="660", GROUP="games" 
+
+Taken from http://forums.gentoo.org/viewtopic-t-953776-start-0.html
+
+Based on the example above, the user running AntiMicro will have to be a member of the games group and the user running the game must not be a part of that group.
+
+To start with, you would launch AntiMicro as you normally would. You would then launch the game as the new user by running su in a terminal before launching the game. If all goes well, controller support will be disabled in the game so you can rely on AntiMicro to provide controller support.
+
+    su <user>
+    supertux2
+
+I will update this post as I come across more techniques to force joystick support to be disabled for games in Linux.
