@@ -36,7 +36,7 @@ The following game became playable due to the incorporation of set support.
 
 #### 0.1
 
-The following games became playable due to this program coming into existence.
+The following games became playable due to this program coming into existence. QJoyPad was not usable for these games without rebinding the controls in the games. QJoyPad had no support for binding mouse buttons to gamepad triggers.
 
     OpenArena
     Warsow
