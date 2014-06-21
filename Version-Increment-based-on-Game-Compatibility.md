@@ -1,4 +1,6 @@
-Many of the version updates to this program have been a result in the program being updated to be able to play a certain game. I thought it might be a good idea to have a reference for games that became playable during the span of the development of AntiMicro.
+Many of the version updates to this program have been a result of the program being updated to be able to play a certain game. I thought it might be a good idea to have a reference for games that became playable during the span of the development of AntiMicro.
+
+Granted, the incorporation of features in later versions of AntiMicro would make games that were playable with previous versions even more playable. Duke Nukem 3D was technically playable well before version 2.4 but the difference in gameplay with that version is such an improvement that using earlier versions would be impractical.
 
 #### 2.4
 
