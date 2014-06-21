@@ -33,3 +33,10 @@ The following games became playable due to the incorporation of proper analog st
 The following game became playable due to the incorporation of set support.
 
     Mass Effect 2
+
+#### 0.1
+
+The following games became playable due to this program coming into existence.
+
+    OpenArena
+    Warsow
