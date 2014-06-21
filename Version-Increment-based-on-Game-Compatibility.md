@@ -11,7 +11,7 @@ The following games became playable with the incorporation of the Enhanced Preci
 
 #### 2.0.1
 
-The following game became playable with the incorporation of key release timers.
+The following game became playable with the incorporation of key press timers.
 
     The Elder Scrolls IV: Oblivion
 
