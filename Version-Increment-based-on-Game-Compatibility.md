@@ -2,6 +2,12 @@ Many of the version updates to this program have been a result of the program be
 
 Granted, the incorporation of features in later versions of AntiMicro would make games that were playable with previous versions even more playable. Duke Nukem 3D was technically playable well before version 2.4 but the difference in gameplay with that version is such an improvement that using earlier versions would be impractical.
 
+#### 2.5
+
+The following game became more playable with the incorporation of diagonal distances. This can be used on the low end of axes to allow walking to be done.
+
+    Half-Life 1
+
 #### 2.4
 
 The following games became playable with the incorporation of the Enhanced Precision mouse acceleration curve.
