@@ -4,7 +4,7 @@ Granted, the incorporation of features in later versions of AntiMicro would make
 
 #### 2.6
 
-The addition of Gradient and Pulse turbo modes allow for racing games to be somewhat playable with version 2.6.
+The addition of Gradient and Pulse turbo modes allow for racing games to be somewhat playable.
 
     Euro Truck Simulator
 
