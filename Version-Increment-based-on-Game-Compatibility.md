@@ -4,7 +4,13 @@ Granted, the incorporation of features in later versions of AntiMicro would make
 
 #### 2.6
 
-Euro Truck Simulator
+The addition of Gradient and Pulse turbo modes allow for racing games to be somewhat playable with version 2.6.
+
+    Euro Truck Simulator
+
+The inclusion of experimental support for uinput allowed Warsow version 1.5.1 to be playable again using antimicro for gamepad support. That version of Warsow is not able to detect events generated using XTest even though older versions worked fine with XTest.
+
+    Warsow (version 1.5.1)
 
 #### 2.5
 
