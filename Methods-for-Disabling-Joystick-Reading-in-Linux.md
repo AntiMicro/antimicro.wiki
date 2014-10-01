@@ -12,7 +12,7 @@ Luckily, there is an option in Wine to disable controller probing. Under PlayOnL
 
 ## SDLHack
 
-One program that I had heard about before but never used is a program called [SDLHack](http://www.jspenguin.org/software/sdlhack/). It is a program for SDL 1.2 applications that will allow you to minimize a fullscreen application without having to create an extra X session. It acts as a library wrapper that modifies the behavior of SDL 1.2 and the library wrapper is loaded using LD_PRELOAD. SDLHack also provides a means to disable joystick support in SDL 1.2. You would run the sdlhack script with the -d flag to disable joystick support in SDL 1.2. The URL for the program is http://www.jspenguin.org/software/sdlhack/.
+One program that I had heard about before but never used previously is a program called [SDLHack](http://www.jspenguin.org/software/sdlhack/). It is a program for SDL 1.2 applications that will allow you to minimize a fullscreen application without having to create an extra X session. It acts as a library wrapper that modifies the behavior of SDL 1.2 and the library wrapper is loaded using LD_PRELOAD. SDLHack also provides a means to disable joystick support in SDL 1.2. You would run the sdlhack script with the -d flag to disable joystick support in SDL 1.2. The URL for the program is http://www.jspenguin.org/software/sdlhack/.
 
     sdlhack -d supertux2
 
