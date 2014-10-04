@@ -44,6 +44,10 @@ This slot type is not useful for regular gamepad buttons although it can be used
 
 ### Delay
 
+Create a delay between two zones of slots. This slot type is similar to a **Hold** slot but there is one big difference. When a Delay slot is used, any slots activated before the delay will remain active.
+
+    Control_L -> Delay 0.50 -> Mouse LB
+
 ### Press Time
 
 ### Mouse Mod
