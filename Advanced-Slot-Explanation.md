@@ -34,6 +34,8 @@ Create partitions of slot assignments that will be activated with successive but
 
 A group of cycles zones can be reset to return to the first cycle zone after a period of inactivity by using the _Auto Reset Cycle after x seconds_ option.
 
+Turbo mode can be used on a button to quickly cycle through cycle zones.
+
 ### Distance
 
 Create a zone of slots that will be activated when an axis has been moved beyond a certain threshold. The most common use for this slot type would be assigning Walk/Run functionality for an analog stick. For a Standard stick, the radial distance of a stick is used instead of the distance of either axis when a stick is currently in a diagonal zone.
