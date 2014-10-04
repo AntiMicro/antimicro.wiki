@@ -1,4 +1,4 @@
-This page is a complement to the [Advanced Slot Explanation](advanced-slot-explanation) page. On this page, the actions that can be mapped by using different slot types will be described. This page will be updated as more assignment techniques are discovered.
+This page is a complement to the [Advanced Slot Explanation](Advanced-Slot-Explanation) page. On this page, the actions that can be mapped by using different slot types will be described. This page will be updated as more assignment techniques are discovered.
 
 ### Combination
 
