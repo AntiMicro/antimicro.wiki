@@ -4,7 +4,7 @@
 
 ### Button Assignment Help
 
-[Advanced Slot Explanation](https://github.com/Ryochan7/antimicro/wiki/Advanced-Slot-Explanation)
+[Advanced Slot Explanation](https://github.com/Ryochan7/antimicro/wiki/Advanced-Slot-Explanation)  
 [Advanced Assignments](https://github.com/Ryochan7/antimicro/wiki/Advanced-Assignments)
 
 ### Workarounds
