@@ -14,7 +14,7 @@ Note: A **Pause** of 0.00 can be used to force a release of any active slots wit
 
 Create a zone of slots that will be activated on a button release. One major use for this kind of slot type is for a Tap or Hold assignment. When multiple release zones are assigned, the times of different slots will be added together to create different timed zones.
 
-In the following example, if a button is held between 0.01 seconds and 0.50 seconds before being released, the R key would be pressed. If a button was held longer than 0.50 seconds before being release then the F key would be pressed.
+In the following example, if a button is held between 0.01 seconds and 0.49 seconds before being released, the R key would be pressed. If a button was held for 0.50 seconds or longer before being release then the F key would be pressed.
 
     Release 0.01 -> R -> Release 0.49 -> F
 
@@ -22,7 +22,17 @@ Any slots activated due to a release slot will remain active for the length of t
 
 ### Hold
 
+Create of zone of slots that will be activated after a button is held for a certain period of time. Any slots activated before a hold zone is activated will be released.
+
+    Hold 1.00 -> Z
+
 ### Cycle
+
+Create partitions of slot assignments that will be activated with successive button presses. This slot type can be useful for assigning weapon shortcut keys. After the last cycle zone has been deactivated, the assignment will be looped and the first cycle zone will be the next active zone again.
+
+    Cycle -> 1 -> Cycle -> 2 -> Cycle -> 3
+
+A group of cycles zones can be reset to return to the first cycle zone after a period of inactivity by using the _Auto Reset Cycle after x seconds_ option.
 
 ### Distance
 
