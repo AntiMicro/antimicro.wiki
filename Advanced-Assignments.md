@@ -6,6 +6,12 @@ This is a simple succession of two or more keyboard key slots or mouse slots.
 
     Shift_L -> W
 
+### Macro
+
+This is an assignment of two or more keyboard key slots, mouse slots, or slot combinations separated by a Pause, Hold, Release, Distance, Cycle, or Delay slot. Macros are used to help create partitions in a button assignment for allowing different actions to occur depending on how long a button is held, how much an axis has been moved, or how many times a button has been pressed.
+
+    Mouse LB -> Pause 0.50 -> Mouse LB
+
 ### Tap and Hold
 
 This assignment type is used to have different slots activated depending on whether a button is tapped or held down. One simple example for the use of this assignment type would be to allow Reload and Use to be assigned to the same button, such as the X button on an Xbox 360 controller, for use in Call of Duty. Typical assignments of this type will require the use of one hold zone and two release zones.
