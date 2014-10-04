@@ -50,7 +50,7 @@ Create a delay between two zones of slots. This slot type is similar to a **Hold
 
 ### Press Time
 
-Specify the time that keys placed past a Press Time slot should be held down. This slot type is used in order to prevent rapid key presses and releases that might be missed by the event loop in a game. This slot type is used in conjunction with Pause and Release slots. Slots that will be released due to the use of a Pause slot or slots activated in a Release zone will remain active for the length of the specified key press time.
+Specify the time that keys placed past a Press Time slot should be held down. This slot type is used in order to prevent rapid key presses and releases that might be missed by the event loop in a game. This slot type is used in conjunction with **Pause** and **Release** slots. Slots that will be released due to the use of a Pause slot or slots activated in a Release zone will remain active for the length of the specified key press time.
 
 By default, a value of 0.10 seconds is used for the key press time. This value can be overwritten at the profile level or at the button level by using a Press Time slot.
 
