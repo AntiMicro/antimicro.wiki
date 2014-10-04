@@ -8,5 +8,6 @@
 [Advanced Assignments](https://github.com/Ryochan7/antimicro/wiki/Advanced-Assignments)
 
 ### Workarounds
-[Methods for Disabling Joystick Reading in Linux](https://github.com/Ryochan7/antimicro/wiki/Methods-for-Disabling-Joystick-Reading-in-Linux)
 
+[Games Not Using Generated Events in Windows](https://github.com/Ryochan7/antimicro/wiki/Games-Not-Using-Generated-Events-in-Windows)  
+[Methods for Disabling Joystick Reading in Linux](https://github.com/Ryochan7/antimicro/wiki/Methods-for-Disabling-Joystick-Reading-in-Linux)
