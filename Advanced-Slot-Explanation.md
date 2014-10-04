@@ -1,4 +1,4 @@
-When creating profiles that go beyond simple keyboard key and mouse mapping, the use of more advanced slot assignments will be needed. Use of the more advanced slot types allow for macros to be created which can be used for many actions such as a Tap and Hold assignment. This page will attempt to explain the behavior of the more advanced slot types.
+When creating profiles that go beyond simple keyboard key and mouse mapping, the use of more advanced slot assignments will be needed. Use of the more advanced slot types allow for macros to be created which can be used for many actions such as a Tap and Hold assignment. This page will attempt to explain the behavior of the more advanced slot types. For an explanation of how various advanced slots can be used to create advanced button assignments, please check out the page [Advanced Assignments](Advanced-Assignments).
 
 ### Pause
 
