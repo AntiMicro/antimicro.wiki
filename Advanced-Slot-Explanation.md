@@ -52,8 +52,12 @@ Create a delay between two zones of slots. This slot type is similar to a **Hold
 
 Specify the time that keys placed past a Press Time slot should be held down. This slot type is used in order to prevent rapid key presses and releases that might be missed by the event loop in a game. This slot type is used in conjunction with Pause and Release slots. Slots that will be released due to the use of a Pause slot or slots activated in a Release zone will remain active for the length of the specified key press time.
 
-By default, a value of 0.100 seconds is used for the key press time. This value can be overwritten at the profile level or at the action level by using a Press Time slot.
+By default, a value of 0.10 seconds is used for the key press time. This value can be overwritten at the profile level or at the button level by using a Press Time slot.
 
     Press Time 0.02 -> A
 
 ### Mouse Mod
+
+Modify all assigned mouse speeds by the specified percentage. This slot type is useful for allowing easier sniping in first person shooters. A Mouse Mod slot can be assigned to a gamepad trigger to modify the mouse speed assigned to an analog stick to slow down the mouse speed when looking down a scope.
+
+    Mouse Mod 50%
