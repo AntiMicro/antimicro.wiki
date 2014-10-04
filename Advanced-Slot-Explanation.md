@@ -1,4 +1,4 @@
-When creating profiles that go beyond simple keyboard key and mouse direction mapping, the use of more advanced slot assignments will be needed. Use of the more advanced slot types allows for macros to be created which can be used for many actions such as a Tap or Hold assignment. This page will attempt to explain the behavior of the more advanced slot types.
+When creating profiles that go beyond simple keyboard key and mouse direction mapping, the use of more advanced slot assignments will be needed. Use of the more advanced slot types allow for macros to be created which can be used for many actions such as a Tap or Hold assignment. This page will attempt to explain the behavior of the more advanced slot types.
 
 ### Pause
 
@@ -35,6 +35,12 @@ Create partitions of slot assignments that will be activated with successive but
 A group of cycles zones can be reset to return to the first cycle zone after a period of inactivity by using the _Auto Reset Cycle after x seconds_ option.
 
 ### Distance
+
+Create a zone of slots that will be activated when an axis has been moved beyond a certain threshold. The most common use for this slot type would be assigning Walk/Run functionality for an analog stick. For a Standard stick, the radial distance of a stick is used instead of the distance of either axis when a stick is currently in a diagonal zone.
+
+     W -> Distance 80% -> Shift -> W
+
+This slot type is not useful for regular gamepad buttons although it can be used with regular gamepad buttons. This is due to a regular gamepad button being at a distance of either 0% or 100%.
 
 ### Delay
 
