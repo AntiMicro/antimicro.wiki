@@ -1,4 +1,4 @@
-When creating profiles that go beyond simple keyboard key and mouse mapping, the use of more advanced slot assignments will be needed. Use of the more advanced slot types allow for macros to be created which can be used for many actions such as a Tap or Hold assignment. This page will attempt to explain the behavior of the more advanced slot types.
+When creating profiles that go beyond simple keyboard key and mouse mapping, the use of more advanced slot assignments will be needed. Use of the more advanced slot types allow for macros to be created which can be used for many actions such as a Tap and Hold assignment. This page will attempt to explain the behavior of the more advanced slot types.
 
 ### Pause
 
@@ -12,7 +12,7 @@ Note: A **Pause** of 0.00 can be used to force a release of any active slots wit
 
 ### Release
 
-Create a zone of slots that will be activated on a button release. One major use for this kind of slot type is for a Tap or Hold assignment. When multiple release zones are assigned, the times of different slots will be added together to create different timed zones.
+Create a zone of slots that will be activated on a button release. One major use for this kind of slot type is for a Tap and Hold assignment. When multiple release zones are assigned, the times of different slots will be added together to create different timed zones.
 
 In the following example, if a button is held between 0.01 seconds and 0.49 seconds before being released, the R key would be pressed. If a button was held for 0.50 seconds or longer before being release then the F key would be pressed.
 
