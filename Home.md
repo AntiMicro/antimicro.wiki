@@ -1,5 +1,12 @@
-Welcome to the antimicro wiki!
+### General Help
 
-https://github.com/Ryochan7/antimicro/wiki/Methods-for-Disabling-Joystick-Reading-in-Linux
+[Adding a New Game Controller Mapping under AntiMicro](https://github.com/Ryochan7/antimicro/wiki/Adding-A-New-Game-Controller-Mapping-under-AntiMicro)
 
-https://github.com/Ryochan7/antimicro/wiki/Adding-A-New-Game-Controller-Mapping-under-AntiMicro
+### Button Assignment Help
+
+[Advanced Slot Explanation](https://github.com/Ryochan7/antimicro/wiki/Advanced-Slot-Explanation)
+[Advanced Assignments](https://github.com/Ryochan7/antimicro/wiki/Advanced-Assignments)
+
+### Workarounds
+[Methods for Disabling Joystick Reading in Linux](https://github.com/Ryochan7/antimicro/wiki/Methods-for-Disabling-Joystick-Reading-in-Linux)
+
