@@ -13,6 +13,6 @@
 [Games Not Using Generated Events in Windows](https://github.com/Ryochan7/antimicro/wiki/Games-Not-Using-Generated-Events-in-Windows)  
 [Methods for Disabling Joystick Reading in Linux](https://github.com/Ryochan7/antimicro/wiki/Methods-for-Disabling-Joystick-Reading-in-Linux)
 
-Misc
+### Misc
 
-[Version-Increment-based-on-Game-Compatibility](https://github.com/Ryochan7/antimicro/wiki/Version-Increment-based-on-Game-Compatibility)
+[Version Increment based on Game Compatibility](https://github.com/Ryochan7/antimicro/wiki/Version-Increment-based-on-Game-Compatibility)
