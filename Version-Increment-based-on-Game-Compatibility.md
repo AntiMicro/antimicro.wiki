@@ -2,6 +2,10 @@ Many of the version updates to this program have been a result of the program be
 
 Granted, the incorporation of features in later versions of AntiMicro would make games that were playable with previous versions even more playable. Duke Nukem 3D was technically playable well before version 2.4 but the difference in gameplay with that version is such an improvement that using earlier versions would be impractical.
 
+#### 2.8
+
+    Red Eclipse
+
 #### 2.6
 
 The addition of Gradient and Pulse turbo modes allow for racing games to be somewhat playable.
