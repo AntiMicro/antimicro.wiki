@@ -2,9 +2,9 @@ This page is a complement to the [Advanced Slot Explanation](Advanced-Slot-Expla
 
 ### Combination
 
-This is a simple succession of two or more keyboard key slots or mouse slots.
+This is a simple succession of two or more keyboard key slots or mouse slots. One common use case for using a combination is to bring up the Steam Overlay in a game.
 
-    Shift_L -> W
+    Shift_L -> Tab
 
 ### Macro
 
