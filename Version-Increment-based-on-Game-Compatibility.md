@@ -4,6 +4,8 @@ Granted, the incorporation of features in later versions of AntiMicro would make
 
 #### 2.8
 
+The following games became playable due to the incorporation of a stick delay. These games overreacted when moving the left stick around rapidly when no delay was imposed. Better control is possible by slightly delaying when a direction change occurs.
+
     Oni
     Red Eclipse
 
