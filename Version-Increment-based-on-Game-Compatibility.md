@@ -44,6 +44,10 @@ The following game became playable due to some optimizations that reduced button
 
     DmC Devil May Cry
 
+The following game became playable due to the incorporation of 8-Way controls for analog sticks and dpads.
+
+    NetHack
+
 #### 0.8
 
 The following games became playable due to the incorporation of proper analog stick support with a configurable diagonal range.
