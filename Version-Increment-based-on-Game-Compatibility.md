@@ -38,6 +38,12 @@ The following game became playable with the incorporation of key press timers an
 
     The Elder Scrolls IV: Oblivion
 
+#### 1.2
+
+The following game became playable with the release of a Windows version of antimicro. As far as I know, the game does not work in Wine due to Hack Shield.
+
+    Ragnarok Online 2
+
 #### 1.0
 
 The following game became playable due to some optimizations that reduced button lag.
