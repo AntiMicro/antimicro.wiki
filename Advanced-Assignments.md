@@ -29,7 +29,7 @@ This assignment type is possible using **Cycle Zones** and setting a **Cycle Res
 
 ### Press and Double Press
 
-The **Double Tap** example can be slightly modified in order to allow for one assignment to be performed when a button is pressed once but a different assignment when a button is pressed twice.
+The **Double Tap** example can be slightly modified in order to allow for one assignment to be performed when a button is pressed once but a different assignment to be performed when a button is pressed twice.
 
     Cycle Reset: 0.50 seconds
     Release 0.01 -> Pause 0.00 -> Release 0.49 -> E -> Cycle -> Release 0.01 -> R -> Release 0.49
