@@ -19,3 +19,17 @@ This assignment type is used to have different slots activated depending on whet
 In the following example, Reload will be assigned to a button tap and Use will be mapped to a button hold. Reload (R) will be activated if a button is pressed for a duration of 0.01 - 0.49 seconds. Use (E) will be activated if a button is held for 0.50 seconds or longer. One important thing to mention is that no slot should be assigned to the final release zone. This will result in no slots being activated for that zone when a button has been held beyond the specified hold time.
 
     Hold 0.50 -> E -> Release 0.01 -> R -> Release 0.49
+
+### Double Tap
+
+This assignment type is possible using **Cycle Zones** and setting a **Cycle Reset** timer to make the button return the start of the assignment list.
+
+    Cycle Reset: 0.50 seconds
+    Release 0.01 -> Pause 0.00 -> Release 0.49 -> Cycle -> Release 0.01 -> R -> Release 0.49
+
+### Press and Double Press
+
+The **Double Tap** example can be slightly modified in order to allow for one assignment to be performed when a button is pressed once but a different assignment when a button is pressed twice.
+
+    Cycle Reset: 0.50 seconds
+    Release 0.01 -> Pause 0.00 -> Release 0.49 -> E -> Cycle -> Release 0.01 -> R -> Release 0.49
