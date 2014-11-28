@@ -10,6 +10,12 @@ Luckily, there is an option in Wine to disable controller probing. Under PlayOnL
 
 ![Game Controllers Window](https://dl.dropboxusercontent.com/u/31073509/antimicro/images/playonlinux_game_controllers.png)
 
+## Controller Unplugged
+
+Many older Linux games do not support controller hotplugging. If those games do not detect a controller when first launched then controller support will be disabled. Luckily, antimicro supports hotplugging and automatically loading the last open profile so there is a simple workaround for this case. Once simple workaround that can be used with older games is to not have the controller plugged in when you start a game.
+
+Make sure to have antimicro launched and the desired profile loaded before unplugging the controller. After unplugging the controller, launch the game and let it get to the title screen. At that point, plug the controller back into your system. antimicro will detect the controller and reload the last open profile for that controller. At that point, antimicro should be usable for controller support.
+
 ## SDLHack
 
 One program that I had heard about before but never used previously is a program called [SDLHack](http://www.jspenguin.org/software/sdlhack/). It is a program for SDL 1.2 applications that will allow you to minimize a fullscreen application without having to create an extra X session. It acts as a library wrapper that modifies the behavior of SDL 1.2 and the library wrapper is loaded using LD_PRELOAD. SDLHack also provides a means to disable joystick support in SDL 1.2. You would run the sdlhack script with the -d flag to disable joystick support in SDL 1.2. The URL for the program is http://www.jspenguin.org/software/sdlhack/.
