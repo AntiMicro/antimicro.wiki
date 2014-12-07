@@ -14,6 +14,7 @@ The following games became playable due to the incorporation of a stick delay. T
 The addition of Gradient and Pulse turbo modes allow for racing games to be somewhat playable.
 
     Euro Truck Simulator
+    FlatOut 2
 
 The inclusion of experimental support for uinput allowed the Linux version of Warsow version 1.5.1 to be playable again using antimicro for gamepad support. That version of Warsow is not able to detect events generated using XTest even though older versions worked fine with XTest.
 
