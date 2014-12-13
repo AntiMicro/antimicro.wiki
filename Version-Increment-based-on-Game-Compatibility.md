@@ -2,6 +2,12 @@ Many of the version updates to this program have been a result of the program be
 
 Granted, the incorporation of features in later versions of AntiMicro would make games that were playable with previous versions even more playable. Duke Nukem 3D was technically playable well before version 2.4 but the difference in gameplay with that version is such an improvement that using earlier versions would be impractical.
 
+#### 2.10
+
+The following demo became playable with less editing due to the incorporation of the stick modifier button. In this scenario, the actual demo worked with the left stick of an Xbox 360 controller but it could only be used for walking. The stick modifier button was used to add the area were Shift would be held down. No stick directional buttons needed to be assigned for that stick.
+
+    DreadOut Demo
+
 #### 2.8
 
 The following games became playable due to the incorporation of a stick delay. These games overreacted when moving the left stick around rapidly when no delay was imposed. Better control is possible by slightly delaying when a direction change occurs.
