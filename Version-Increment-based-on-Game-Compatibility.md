@@ -4,7 +4,7 @@ Granted, the incorporation of features in later versions of AntiMicro would make
 
 #### 2.10
 
-The following demo became playable with less editing due to the incorporation of the stick modifier button. In this scenario, the actual demo worked with the left stick of an Xbox 360 controller but it could only be used for walking. The stick modifier button was used to add the area were the Shift key would be held down. No stick directional buttons needed to be assigned for that stick.
+The following demo became playable with less editing due to the incorporation of the stick modifier button. The actual demo worked with the left stick of an Xbox 360 controller but it could only be used for walking. The stick modifier button was used to add the area were the Shift key would be held down. No stick directional buttons needed to be assigned for that stick.
 
     DreadOut Demo
 
