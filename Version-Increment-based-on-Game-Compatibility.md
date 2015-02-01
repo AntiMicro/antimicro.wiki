@@ -2,6 +2,12 @@ Many of the version updates to this program have been a result of the program be
 
 Granted, the incorporation of features in later versions of AntiMicro would make games that were playable with previous versions even more playable. Duke Nukem 3D was technically playable well before version 2.4 but the difference in gameplay with that version is such an improvement that using earlier versions would be impractical.
 
+#### 2.11
+
+The following game became playable due to changes in the Enhanced Precision mouse acceleration curve.
+
+    Painkiller: Black Edition
+
 #### 2.10
 
 The following demo became playable with less editing due to the incorporation of the stick modifier button. The actual demo worked with the left stick of an Xbox 360 controller but it could only be used for walking. The stick modifier button was used to add the area were the Shift key would be held down so that the main character would run. No stick directional buttons needed to be assigned for that stick.
