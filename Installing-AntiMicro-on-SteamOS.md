@@ -39,3 +39,9 @@ Now, you will actually install AntiMicro. You will have to run dpkg in order to 
 
 If all goes well, dpkg should not throw any errors during the installation and you will be able to run AntiMicro. With AntiMicro installed on your system, you will be able to download or create 
 profiles that will give you reasonable gamepad support for an application. You can then make a custom bash script to load AntiMicro with the appropriate profile and then your desired game.
+
+### Running The Program
+
+Running antimicro on SteamOS is a bit different than with other Linux distributions due to the way that the sessions are set up. For some tips on getting antimicro running on SteamOS, you can check out the following page.
+
+https://github.com/Ryochan7/antimicro/wiki/Using-antimicro-on-SteamOS
