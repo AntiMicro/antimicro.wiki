@@ -2,6 +2,12 @@ Many of the version updates to this program have been a result of the program be
 
 Granted, the incorporation of features in later versions of AntiMicro would make games that were playable with previous versions even more playable. Duke Nukem 3D was technically playable well before version 2.4 but the difference in gameplay with that version is such an improvement that using earlier versions would be impractical.
 
+#### 2.15
+
+The following game became more playable due to changes in the Enhanced Precision mouse acceleration curve, changes in the extra mouse acceleration routine, and proper interpolation being done in regards to the diagonal range of sticks.
+
+    Torchlight 2
+
 #### 2.12
 
 The following game became more playable due to the integration of extra mouse acceleration for axes.
