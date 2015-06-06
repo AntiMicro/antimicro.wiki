@@ -4,7 +4,7 @@
 
 This mouse curve splits an axis into three different regions. The ranges for each region are 0% - 40%, 40.1% - 80%, and 80.1% - 100%. Depending on how far an axis has been moved, a different form of mouse acceleration is perform. Here is a rough breakdown on the various acceleration methods that are used for each region.
 
-    0% - 40%: Reduced (0.25x)  
+    0% - 40%: Reduced (0.405x)  
     40.1% - 80%: Linear  
     80.1% - 100%: Accelerated
 
@@ -32,7 +32,7 @@ Stub
 
 Like with _Enhanced Precision_, an axis is split into three regions. The ranges of the regions are the same as in _Enhanced Precision_. The big difference is what happens when the axis is moved to its final region. When an axis is moved to its final region, an easing method is started and the mouse speed is increased as an axis stays in its final region. The mouse speed will reach its maximum after 0.75 seconds. The mouse acceleration curve attempts to emulate the behavior of camera control in many recent first person shooters when using controller support; two big examples would be Borderlands 2 and Half-Life 2.
 
-    0% - 40%: Reduced (0.25x)  
+    0% - 40%: Reduced (0.405x)  
     40.1% - 80%: Linear  
     80.1% - 100%: easeInQuad
 
@@ -40,6 +40,6 @@ Like with _Enhanced Precision_, an axis is split into three regions. The ranges 
 
 Similar to _Easing Quadratic_ but an easeInCubic method is used when an axis is moved to its final region.
 
-    0% - 40%: Reduced (0.25x)  
+    0% - 40%: Reduced (0.405x)  
     40.1% - 80%: Linear  
     80.1% - 100%: easeInCubic
