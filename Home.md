@@ -1,6 +1,7 @@
 ### General Help
 
 [Adding a New Game Controller Mapping under AntiMicro](https://github.com/Ryochan7/antimicro/wiki/Adding-A-New-Game-Controller-Mapping-under-AntiMicro)  
+[Command line flags](https://github.com/Ryochan7/antimicro/wiki/Command-line-flags)
 [Installing antimicro on SteamOS](https://github.com/Ryochan7/antimicro/wiki/Installing-AntiMicro-on-SteamOS)  
 [Using antimicro on SteamOS](https://github.com/Ryochan7/antimicro/wiki/Using-antimicro-on-SteamOS)  
 [Mouse Settings](https://github.com/Ryochan7/antimicro/wiki/Mouse-Settings)
