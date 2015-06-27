@@ -1,3 +1,7 @@
+### Preface
+
+Most of this page is based around getting antimicro to work on SteamOS Alchemist. Getting antimicro installed on SteamOS Brewmaster is a bit easier. One big difference is that the problem with Qt packages has been resolved in the Brewmaster repository. The only package that is required to be pulled from the Debian Jessie repository is libsdl2-2.0-0.
+
 ### SteamOS Modifications
 
 The first major piece of documentation that you will want to read, if you haven't done so for your SteamOS installation, is the post [Installing applications from the Debian repo in SteamOS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814396114274132/). It details some essential, although unsupported, post-install steps that most technical-minded SteamOS users will want to perform in order to get a greater amount of control over the SteamOS environment, particularly for the purpose of installing software not provided by the Steam client or in the SteamOS repositories. In summation, the post will tell you how to enable Debian Wheezy repositories in order to have access to more software, pinning the Debian Wheezy repositories so that there will be the least amount of chance of Debian packages overridding SteamOS packages, and telling you how to specify that you want to install software from Debian repositories as opposed to software from the SteamOS repository.
