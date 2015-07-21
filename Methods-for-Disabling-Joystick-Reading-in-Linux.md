@@ -44,9 +44,14 @@ One program that I had heard about before but never used previously is a program
 
 One method that can be used to keep an application from reading a game controller is to disable read access for the corresponding device file under /dev/input. Firstly, launch antimicro and make sure that the application can detect your controller. If the controller is detected and can read events from the gamepad then you will want to find the corresponding device file for the gamepad. You will have to change the permissions on the device before launching a game so that it will not be able to use the controller. You can run `less /proc/bus/input/devices` to find the controller device file or look at the files listed under /dev/input/by-id. Once the proper device file is found, change the permissions on the device so that your normal user does not have access to read the controller; this should not affect already open applications that have access to the controller.
 
-    $ sudo chmod 600 /dev/input/by-id/usb-©Microsoft_Corporation_Controller_03C20DE-event-joystick
+    $ sudo chmod 000 /dev/input/by-id/usb-©Microsoft_Corporation_Controller_03C20DE-event-joystick
 
 Once you are done with a game and want to have proper access to the device file again, you can give your user read permissions again and newly launched applications should be able to detect the controller again. Depending on the udev rules set on your system, you could also unplug and replug your controller into your system and the proper file permissions should be restored.
+
+You can take this one step further by allowing your main user to disable gamepad devices without needing to use sudo. This would be useful for making launch scripts to use in Steam. A udev rule will need to be added so that event\*, and optionally js\*, devices will be the owner of those devices so that the user can change the permissions of those devices as needed. The following example shows how to give the steam user in SteamOS permission to be able to perform a chmod without needing to use sudo.
+
+    KERNEL=="event*", NAME=="input/%k", MODE="660", OWNER="steam", GROUP="input"
+    KERNEL=="js*",    NAME=="input/%k", MODE="660", OWNER="steam", GROUP="input"
 
 ### Different User
 
