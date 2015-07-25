@@ -1,5 +1,7 @@
 One problem that people have had with AntiMicro in the past is when a game has bad controller support. In some cases, the game will allow you to disable controller support in the game so you can use AntiMicro as a form of controller support. In other cases, there are games that will force controller support to be enabled if the game detects any joystick devices on your system. When a game forces controller support to be enabled, it can be a hassle, if not impossible, to use AntiMicro to fix controller support in a game. However, there are a few ways to get around the problem of games having bad controller support depending on the situation. I will talk about a few methods that I have found on Linux to temporarily disable controller support in a game. Different methods work better under certain situations.
 
+I will update this post as I come across more techniques to force joystick support to be disabled for games in Linux.
+
 ## Wine Games
 
 One game that I run under Wine that has caused many problems regarding bad controller support is [DmC Devil May Cry](http://www.devilmaycry.com/). The controls within the game work fine although manual mapping is required. However, the menus are unusable. When you try to navigate a menu, the cursor goes all over the place even when you don't touch the controller so you cannot land on the proper menu item.
@@ -91,5 +93,3 @@ To start with, you would launch AntiMicro as you normally would. You would then 
 
     su <user>
     supertux2
-
-I will update this post as I come across more techniques to force joystick support to be disabled for games in Linux.
