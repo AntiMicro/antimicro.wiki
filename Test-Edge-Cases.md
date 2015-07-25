@@ -1,4 +1,4 @@
-Although analog sticks can't match the fine control and precision of a real mouse for several reasons, it is vital to get mouse movement to behave as close as possible given the limitations of the hardware being used. The following page will briefly describe some common games and applications that are used to test the current state of mouse emulation.
+Although analog sticks can't match the fine control and precision of a real mouse for several reasons, it is vital to get mouse movement to behave as closely as possible given the limitations of the hardware being used. The following page will briefly describe some common games and applications that are used to test the current state of mouse emulation.
 
 ## Civilization 5
 
@@ -16,4 +16,4 @@ Painkiller requires some very quick mouse aiming in order to be able to survive 
 
 ## System Shock 2
 
-The inventory system and the PDA that you utilize in the game require really fine mouse control and are essential in order to be able to play the game. A common problem is that mouse emulation could be set up to work well with either the inventory system or normal gameplay but not be suitable for both. One common way around that problem would be to have two different modes with different mouse speeds for each mode. Although playing that way is possible, it is kind of bothersome to manage which mode is currently active especially if the normal routine for switching modes can be circumvented in the game.
+The inventory system and the PDA that you utilize in the game require really fine mouse control and are essential in order to be able to play the game. A common problem is that mouse emulation could be set up to work well with either the inventory system or normal gameplay but not be suitable for both. One common way around that problem would be to have two different modes with different mouse speeds set up for each mode. Although playing that way is possible, it is kind of bothersome to manage which mode is currently active especially if the normal routine for switching modes can be circumvented in the game.
