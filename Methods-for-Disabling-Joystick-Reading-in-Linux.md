@@ -48,7 +48,7 @@ One method that can be used to keep an application from reading a game controlle
 
 Once you are done with a game and want to have proper access to the device file again, you can give your user read permissions again and newly launched applications should be able to detect the controller again. Depending on the udev rules set on your system, you could also unplug and replug your controller into your system and the proper file permissions should be restored.
 
-You can take this one step further by allowing your main user to disable gamepad devices without needing to use sudo. This would be useful for making launch scripts to use in Steam. A udev rule will need to be added so that event\*, and optionally js\*, devices will owned by your normal user so that the user can change the permissions of those devices as needed. The following example shows how to give the steam user in SteamOS permission to be able to perform a chmod without needing to use sudo.
+You can take this one step further by allowing your main user to disable gamepad devices without needing to use sudo. This would be useful for making launch scripts to use in Steam. A udev rule will need to be added so that event\*, and optionally js\*, devices will be owned by your normal user so that the user can change the permissions of those devices as needed. The following example shows how to give the steam user in SteamOS permission to be able to perform a chmod without needing to use sudo.
 
     KERNEL=="event*", NAME=="input/%k", MODE="660", OWNER="steam", GROUP="input"
     KERNEL=="js*",    NAME=="input/%k", MODE="660", OWNER="steam", GROUP="input"
