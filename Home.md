@@ -20,4 +20,5 @@
 ### Misc
 
 [Known Unsupported Games](https://github.com/Ryochan7/antimicro/wiki/Known-Unsupported-Games)  
+[Test Edge Cases](https://github.com/Ryochan7/antimicro/wiki/Test-Edge-Cases)  
 [Version Increment based on Game Compatibility](https://github.com/Ryochan7/antimicro/wiki/Version-Increment-based-on-Game-Compatibility)
