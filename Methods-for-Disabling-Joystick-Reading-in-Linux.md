@@ -8,7 +8,7 @@ This problem is annoying enough to make me not want to use the built-in controll
 
 Luckily, there is an option in Wine to disable controller probing. Under PlayOnLinux, you must open a command prompt for the virtual drive that is associated with your game. In PlayOnLinux, you would go to Configure -> Drive -> Wine and click the Command prompt button; in a terminal, you would typically run the program wineconsole. A new command prompt will then launch through Wine. From there, you run the program control. A new window will appear and you will click the Game Controllers option. From here, you can tell Wine to not probe the selected joystick devices.
 
-![Game Controllers Window](https://dl.dropboxusercontent.com/u/31073509/antimicro/images/playonlinux_game_controllers.png)
+![Game Controllers Window](https://github.com/AntiMicro/antimicro/wiki/imgs/playonlinux_game_controllers.png)
 
 ## Controller Unplugged
 

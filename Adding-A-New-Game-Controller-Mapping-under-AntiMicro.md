@@ -6,11 +6,11 @@ http://hg.libsdl.org/SDL/file/tip/src/joystick/SDL_gamecontrollerdb.h
 
 In order to use a controller that is not supported directly by SDL 2, you will have to map your controller in AntiMicro so that you will be able to use and create universal Game Controller profiles. Firstly, open the tab for the controller that you would like to map. After that, open the Options menu in the main menubar and then click on Game Controller Mapping.
 
-![AntiMicro Option Mapping](https://dl.dropboxusercontent.com/u/31073509/antimicro/images/antimicro_gcmapping_main_large.png)
+![AntiMicro Option Mapping](https://github.com/AntiMicro/antimicro/wiki/imgs/antimicro_gcmapping_main_large.png)
 
 The Game Controller Mapping window will then open for that controller. In this window, you will create the appropriate mapping for the controller.
 
-![AntiMicro Game Controller Mapping Window](https://dl.dropboxusercontent.com/u/31073509/antimicro/images/antimicro_gcmapping_window_large.png)
+![AntiMicro Game Controller Mapping Window](https://github.com/AntiMicro/antimicro/wiki/imgs/antimicro_gcmapping_window_large.png)
 
 You will highlight a cell in the table to start the process. Highlight the cell in the A row. You will then press the button on your controller that corresponds to the placement of the A button on the example controller; for people using a version older than 2.1.1, please refer to a picture of the Xbox 360 controller. After that, the cell will be updated with the assignment and the next cell will get highlighted automatically. The next button will also be highlighted on the example controller. Go through that process for each button and axis until you reach the end of the list. When you have finished making the assignments for your controller, press the Save button in order to have AntiMicro save the controller mapping that you just created. You will then have to either select the Update Joysticks option under Options or you will have to unplug the controller and plug it back in so that the mapping will be active.
 
