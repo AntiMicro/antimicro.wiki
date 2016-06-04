@@ -48,4 +48,4 @@ profiles that will give you reasonable gamepad support for an application. You c
 
 Running antimicro on SteamOS is a bit different than with other Linux distributions due to the way that the sessions are set up. For some tips on getting antimicro running on SteamOS, you can check out the following page.
 
-https://github.com/Ryochan7/antimicro/wiki/Using-antimicro-on-SteamOS
+https://github.com/AntiMicro/antimicro/wiki/Using-antimicro-on-SteamOS

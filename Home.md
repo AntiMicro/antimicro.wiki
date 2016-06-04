@@ -1,24 +1,24 @@
 ### General Help
 
-[Adding a New Game Controller Mapping under AntiMicro](https://github.com/Ryochan7/antimicro/wiki/Adding-A-New-Game-Controller-Mapping-under-AntiMicro)  
-[Command line flags](https://github.com/Ryochan7/antimicro/wiki/Command-line-flags)  
-[Installing antimicro on SteamOS](https://github.com/Ryochan7/antimicro/wiki/Installing-AntiMicro-on-SteamOS)  
-[Using antimicro on SteamOS](https://github.com/Ryochan7/antimicro/wiki/Using-antimicro-on-SteamOS)  
-[Mouse Settings](https://github.com/Ryochan7/antimicro/wiki/Mouse-Settings)
+[Adding a New Game Controller Mapping under AntiMicro](https://github.com/AntiMicro/antimicro/wiki/Adding-A-New-Game-Controller-Mapping-under-AntiMicro)  
+[Command line flags](https://github.com/AntiMicro/antimicro/wiki/Command-line-flags)  
+[Installing antimicro on SteamOS](https://github.com/AntiMicro/antimicro/wiki/Installing-AntiMicro-on-SteamOS)  
+[Using antimicro on SteamOS](https://github.com/AntiMicro/antimicro/wiki/Using-antimicro-on-SteamOS)  
+[Mouse Settings](https://github.com/AntiMicro/antimicro/wiki/Mouse-Settings)
 
 ### Button Assignment Help
 
-[Advanced Slot Explanation](https://github.com/Ryochan7/antimicro/wiki/Advanced-Slot-Explanation)  
-[Advanced Assignments](https://github.com/Ryochan7/antimicro/wiki/Advanced-Assignments)  
-[Set Selection](https://github.com/Ryochan7/antimicro/wiki/Set-Selection)
+[Advanced Slot Explanation](https://github.com/AntiMicro/antimicro/wiki/Advanced-Slot-Explanation)  
+[Advanced Assignments](https://github.com/AntiMicro/antimicro/wiki/Advanced-Assignments)  
+[Set Selection](https://github.com/AntiMicro/antimicro/wiki/Set-Selection)
 
 ### Workarounds
 
-[Games Not Using Generated Events in Windows](https://github.com/Ryochan7/antimicro/wiki/Games-Not-Using-Generated-Events-in-Windows)  
-[Methods for Disabling Joystick Reading in Linux](https://github.com/Ryochan7/antimicro/wiki/Methods-for-Disabling-Joystick-Reading-in-Linux)
+[Games Not Using Generated Events in Windows](https://github.com/AntiMicro/antimicro/wiki/Games-Not-Using-Generated-Events-in-Windows)  
+[Methods for Disabling Joystick Reading in Linux](https://github.com/AntiMicro/antimicro/wiki/Methods-for-Disabling-Joystick-Reading-in-Linux)
 
 ### Misc
 
-[Known Unsupported Games](https://github.com/Ryochan7/antimicro/wiki/Known-Unsupported-Games)  
-[Test Edge Cases](https://github.com/Ryochan7/antimicro/wiki/Test-Edge-Cases)  
-[Version Increment based on Game Compatibility](https://github.com/Ryochan7/antimicro/wiki/Version-Increment-based-on-Game-Compatibility)
+[Known Unsupported Games](https://github.com/AntiMicro/antimicro/wiki/Known-Unsupported-Games)  
+[Test Edge Cases](https://github.com/AntiMicro/antimicro/wiki/Test-Edge-Cases)  
+[Version Increment based on Game Compatibility](https://github.com/AntiMicro/antimicro/wiki/Version-Increment-based-on-Game-Compatibility)
