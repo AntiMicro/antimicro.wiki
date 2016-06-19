@@ -22,3 +22,7 @@
 [Known Unsupported Games](https://github.com/AntiMicro/antimicro/wiki/Known-Unsupported-Games)  
 [Test Edge Cases](https://github.com/AntiMicro/antimicro/wiki/Test-Edge-Cases)  
 [Version Increment based on Game Compatibility](https://github.com/AntiMicro/antimicro/wiki/Version-Increment-based-on-Game-Compatibility)
+
+### Development
+
+[Translating antimicro](https://github.com/AntiMicro/antimicro/wiki/Translating-AntiMicro)
