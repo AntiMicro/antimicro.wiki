@@ -4,7 +4,8 @@
 [Command line flags](https://github.com/AntiMicro/antimicro/wiki/Command-line-flags)  
 [Installing antimicro on SteamOS](https://github.com/AntiMicro/antimicro/wiki/Installing-AntiMicro-on-SteamOS)  
 [Using antimicro on SteamOS](https://github.com/AntiMicro/antimicro/wiki/Using-antimicro-on-SteamOS)  
-[Mouse Settings](https://github.com/AntiMicro/antimicro/wiki/Mouse-Settings)
+[Mouse Settings](https://github.com/AntiMicro/antimicro/wiki/Mouse-Settings)  
+[Automatically Loading Profiles](https://github.com/AntiMicro/antimicro/wiki/Automatically-Loading-Profiles)
 
 ### Button Assignment Help
 
